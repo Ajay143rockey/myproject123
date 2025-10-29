@@ -1,0 +1,16 @@
+Selected Area
+
+Press Windows + Shift + S
+→ The screen dims, and you can drag to select an area.
+→ The image is copied to your clipboard (you can paste it anywhere).
+
+4. Save Automatically
+
+Press Windows + PrtScn
+→ Saves the screenshot directly to:
+Pictures → Screenshots
+
+5. Using Snipping Tool
+
+Search “Snipping Tool” or “Snip & Sketch” from Start Menu.
+→ Choose New → select area → Save As.
